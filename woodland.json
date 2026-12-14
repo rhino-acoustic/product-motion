@@ -1,0 +1,17 @@
+{
+  "edition": "woodland-02",
+  "ground": "forest_floor",
+  "license": "https://polyhaven.com/license",
+  "models": {
+    "rock": "rock_moss_set_02",
+    "fern": "fern_02",
+    "root": "dead_tree_trunk_02",
+    "tree": "tree_small_02",
+    "moss": "moss_01",
+    "fir": "fir_sapling",
+    "shrub": "shrub_01",
+    "brush": "shrub_03",
+    "grass": "grass_medium_02",
+    "stump": "tree_stump_01"
+  }
+}
